@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://-69d2a030.zappy5.app
+https://example.com
 ברוכים הבאים לזיו, חנות האופנה המקוונת שמביאה לך פריטים מעודכנים במחירים שווים. גלה קולקציות טרנדיות, השראה יומית וקניות קלות אונליין. התחל את המסע האופנתי שלך עכשיו.
 
 ### לוקבוק
-https://-69d2a030.zappy5.app/lookbook
+https://example.com/lookbook
 דפדף בלוקבוק המעורר של זיו ומצא השראה למראה הבא שלך. צילומי סטיילינג מקצועיים, שילובים מפתיעים וטרנדים חמים מחכים לך. היכנס לעולם של יצירה אופנתית.
 
 ### קיימות
-https://-69d2a030.zappy5.app/sustainability
+https://example.com/sustainability
 זיו מאמינה באופנה שמכבדת את הסביבה. גלה את מחויבותנו לקיימות, חומרים ממוחזרים, ייצור אתי ותהליכים שקופים. הצטרף למהפכה הירוקה בלי לוותר על סטייל.
 
 ### אודות
-https://-69d2a030.zappy5.app/about
+https://example.com/about
 הסיפור של זיו מתחיל בתשוקה לאופנה נגישה ומרגשת. למד על החזון שלנו, הצוות שמאחורי המותג, והערכים שמנחים אותנו בכל תפר ובד. בוא להכיר אותנו מקרוב.
 
 ### צור קשר
-https://-69d2a030.zappy5.app/contact
+https://example.com/contact
 יש שאלה על מידה, משלוח או סטיילינג אישי? צוות זיו ישמח לעזור. מלא את הטופס, שלח הודעה, או מצא אותנו ברשתות החברתיות. השירות האישי שלנו מחכה לך.
 
 ### Products
-https://-69d2a030.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - זיו
 
 ### Cart
-https://-69d2a030.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-69d2a030.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-69d2a030.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-69d2a030.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-69d2a030.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-69d2a030.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - זיו
 
 ### Category
-https://-69d2a030.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - זיו
 
 ### תודה שפנית אלינו
-https://-69d2a030.zappy5.app/thank-you
+https://example.com/thank-you
 זיו - תודה שפנית אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-69d2a030.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-69d2a030.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-69d2a030.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -101,8 +101,8 @@ Fashion & Apparel
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-69d2a030.zappy5.app/sitemap.xml
-- Robots: https://-69d2a030.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-69d2a030.zappy5.app/llms-full.txt
-- Products (JSON): https://-69d2a030.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-69d2a030.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

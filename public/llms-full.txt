@@ -2,13 +2,13 @@
 
 An online clothing store aimed at selling fashion items. The specific niche, brand identity, target audience, and unique style are yet to be defined.
 
-Source: https://-69d2a030.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את הסגנון החדש שלך באופנת רחוב — זיו
 
-URL: https://-69d2a030.zappy5.app
+URL: https://example.com
 Description: ברוכים הבאים לזיו, חנות האופנה המקוונת שמביאה לך פריטים מעודכנים במחירים שווים. גלה קולקציות טרנדיות, השראה יומית וקניות קלות אונליין. התחל את המסע האופנתי שלך עכשיו.
 
 גלה את הסגנון החדש שלך באופנת רחוב — זיו
@@ -512,7 +512,7 @@ Description: ברוכים הבאים לזיו, חנות האופנה המקוו�
 
 ## השראה ויזואלית: הצצה לקולקציית הלוקבוק — זיו
 
-URL: https://-69d2a030.zappy5.app/lookbook
+URL: https://example.com/lookbook
 Description: דפדף בלוקבוק המעורר של זיו ומצא השראה למראה הבא שלך. צילומי סטיילינג מקצועיים, שילובים מפתיעים וטרנדים חמים מחכים לך. היכנס לעולם של יצירה אופנתית.
 
 השראה ויזואלית: הצצה לקולקציית הלוקבוק — זיו
@@ -907,7 +907,7 @@ Description: דפדף בלוקבוק המעורר של זיו ומצא השרא�
 
 ## אופנה עם אחריות: הדרך הירוקה של המותג — זיו
 
-URL: https://-69d2a030.zappy5.app/sustainability
+URL: https://example.com/sustainability
 Description: זיו מאמינה באופנה שמכבדת את הסביבה. גלה את מחויבותנו לקיימות, חומרים ממוחזרים, ייצור אתי ותהליכים שקופים. הצטרף למהפכה הירוקה בלי לוותר על סטייל.
 
 אופנה עם אחריות: הדרך הירוקה של המותג — זיו
@@ -1354,7 +1354,7 @@ Q
 
 ## מאחורי הקלעים: הכירו את הנשמה של זיו — זיו
 
-URL: https://-69d2a030.zappy5.app/about
+URL: https://example.com/about
 Description: הסיפור של זיו מתחיל בתשוקה לאופנה נגישה ומרגשת. למד על החזון שלנו, הצוות שמאחורי המותג, והערכים שמנחים אותנו בכל תפר ובד. בוא להכיר אותנו מקרוב.
 
 מאחורי הקלעים: הכירו את הנשמה של זיו — זיו
@@ -1734,7 +1734,7 @@ Description: הסיפור של זיו מתחיל בתשוקה לאופנה נג�
 
 ## דברו איתנו: אנחנו כאן בשביל הסטייל שלך — זיו
 
-URL: https://-69d2a030.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה על מידה, משלוח או סטיילינג אישי? צוות זיו ישמח לעזור. מלא את הטופס, שלח הודעה, או מצא אותנו ברשתות החברתיות. השירות האישי שלנו מחכה לך.
 
 דברו איתנו: אנחנו כאן בשביל הסטייל שלך — זיו
@@ -2126,7 +2126,7 @@ Description: יש שאלה על מידה, משלוח או סטיילינג אי�
 
 ## מוצרים
 
-URL: https://-69d2a030.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - זיו
 
 מוצרים - זיו
@@ -2386,7 +2386,7 @@ Description: המוצרים שלנו - זיו
 
 ## עגלת קניות
 
-URL: https://-69d2a030.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - זיו
@@ -2622,7 +2622,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-69d2a030.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - זיו
@@ -3044,7 +3044,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-69d2a030.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - זיו
@@ -3287,7 +3287,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-69d2a030.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - זיו
@@ -3685,7 +3685,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-69d2a030.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - זיו
@@ -3945,7 +3945,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-69d2a030.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - זיו
@@ -4234,7 +4234,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-69d2a030.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - זיו
 
 פרטי המוצר - זיו
@@ -4472,7 +4472,7 @@ Description: פרטי המוצר - זיו
 
 ## מוצרים
 
-URL: https://-69d2a030.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - זיו
 
 מוצרים - זיו
@@ -4734,7 +4734,7 @@ Description: מוצרים - זיו
 
 ## מדיניות פרטיות
 
-URL: https://-69d2a030.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5014,7 +5014,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-69d2a030.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5303,7 +5303,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-69d2a030.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5611,7 +5611,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-69d2a030.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: זיו - תודה שפנית אלינו
 
 תודה שפנית אלינו
