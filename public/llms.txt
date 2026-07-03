@@ -1,0 +1,108 @@
+# זיו — Generative Engine Optimization Map
+
+> An online clothing store aimed at selling fashion items. The specific niche, brand identity, target audience, and unique style are yet to be defined.
+
+---
+
+## Pages
+
+### בית
+https://-69d2a030.zappy5.app
+ברוכים הבאים לזיו, חנות האופנה המקוונת שמביאה לך פריטים מעודכנים במחירים שווים. גלה קולקציות טרנדיות, השראה יומית וקניות קלות אונליין. התחל את המסע האופנתי שלך עכשיו.
+
+### לוקבוק
+https://-69d2a030.zappy5.app/lookbook
+דפדף בלוקבוק המעורר של זיו ומצא השראה למראה הבא שלך. צילומי סטיילינג מקצועיים, שילובים מפתיעים וטרנדים חמים מחכים לך. היכנס לעולם של יצירה אופנתית.
+
+### קיימות
+https://-69d2a030.zappy5.app/sustainability
+זיו מאמינה באופנה שמכבדת את הסביבה. גלה את מחויבותנו לקיימות, חומרים ממוחזרים, ייצור אתי ותהליכים שקופים. הצטרף למהפכה הירוקה בלי לוותר על סטייל.
+
+### אודות
+https://-69d2a030.zappy5.app/about
+הסיפור של זיו מתחיל בתשוקה לאופנה נגישה ומרגשת. למד על החזון שלנו, הצוות שמאחורי המותג, והערכים שמנחים אותנו בכל תפר ובד. בוא להכיר אותנו מקרוב.
+
+### צור קשר
+https://-69d2a030.zappy5.app/contact
+יש שאלה על מידה, משלוח או סטיילינג אישי? צוות זיו ישמח לעזור. מלא את הטופס, שלח הודעה, או מצא אותנו ברשתות החברתיות. השירות האישי שלנו מחכה לך.
+
+### Products
+https://-69d2a030.zappy5.app/products
+המוצרים שלנו - זיו
+
+### Cart
+https://-69d2a030.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-69d2a030.zappy5.app/checkout
+תשלום
+
+### Login
+https://-69d2a030.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-69d2a030.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-69d2a030.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-69d2a030.zappy5.app/product/:slug
+פרטי המוצר - זיו
+
+### Category
+https://-69d2a030.zappy5.app/category/:slug
+מוצרים - זיו
+
+### תודה שפנית אלינו
+https://-69d2a030.zappy5.app/thank-you
+זיו - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-69d2a030.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-69d2a030.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-69d2a030.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About זיו
+An online clothing store aimed at selling fashion items. The specific niche, brand identity, target audience, and unique style are yet to be defined.
+
+## Target Audience
+- אופנתיות צעירות
+- קונים מודעים סביבתית
+- מקצוענים עסוקים
+
+## Industry
+Fashion & Apparel
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-69d2a030.zappy5.app/sitemap.xml
+- Robots: https://-69d2a030.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-69d2a030.zappy5.app/llms-full.txt
+- Products (JSON): https://-69d2a030.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-69d2a030.zappy5.app/product-feed.xml
